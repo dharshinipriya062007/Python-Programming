@@ -1,0 +1,11 @@
+import math
+side=int(input())
+length=int(input())
+breadth=int(input())
+radius=int(input())
+base=int(input())
+height=int(input())
+print(f"Area of Square={side*side}")
+print(f"Area of Rectangle={length*breadth}")
+print(f"Area of Circle={int((radius**2)*math.pi*100)/100}")
+print(f"Area of Triangle={int((1/2)*base*height)}")
