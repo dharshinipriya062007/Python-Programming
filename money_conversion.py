@@ -1,0 +1,5 @@
+a=int(input())
+print(f"500 Notes: {int(a/500)}")
+rem=a-((a//500)*500)
+print(f"200 Notes: {int(rem//200)}")
+print(f"50 Notes: {(rem-(rem//200)*200)//50}")
