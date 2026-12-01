@@ -1,9 +1,7 @@
-p,i,y=int(input()),int(input()),int(input())
-p_i=(p*i*y)/100
-print(f"{p_i:.2f}")
-fin=p+p_i
-print(f"{fin:.2f}")
-dis=(p_i*2)/100
-print(f"{dis:.2f}")
-tot=fin-dis
-print(f"{tot:.2f}")
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+w=int(input())
+x=int(input())
+y=int(input())
+tot=w*y+100
+rev=w*x
+print(abs(rev-tot))
