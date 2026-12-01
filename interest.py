@@ -1,0 +1,9 @@
+p,i,y=int(input()),int(input()),int(input())
+p_i=(p*i*y)/100
+print(f"{p_i:.2f}")
+fin=p+p_i
+print(f"{fin:.2f}")
+dis=(p_i*2)/100
+print(f"{dis:.2f}")
+tot=fin-dis
+print(f"{tot:.2f}")
