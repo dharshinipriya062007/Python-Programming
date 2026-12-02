@@ -3,7 +3,7 @@ s=str(n)
 arr=[]
 for i in range(0,len(s)):
     arr.append(int(s[i]))
-if n>=100:
+if n>=100 or n<=8:
     print("Invalid Input")
 else:
     
