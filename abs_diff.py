@@ -1,0 +1,6 @@
+
+s=input()
+score=0
+for i in range(1,len(s)):
+    score+=abs(ord(s[i-1])-ord(s[i]))
+print(score)
