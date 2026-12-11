@@ -1,7 +1,7 @@
 # Enter your code here. Read input from STDIN. Print output to 
 n=int(input())
 arr=list(map(int,input().split()))
-k=int(input())
+k=int(input()) 
 temp=[]
 res=[]
 i=0
